@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Painel de Confiabilidade (exemplo) | Marco Zero</title>
+<title>Painel de Confiabilidade (exemplo) | ORBEX</title>
+<meta name="theme-color" content="#06182B">
+<link rel="icon" type="image/svg+xml" href="img/orbex-icone-app.svg">
 <meta name="description" content="Exemplo de painel de confiabilidade para uma fábrica de fertilizantes: disponibilidade, MTBF, MTTR, bad actors, backlog e plano de ação. Dados fictícios.">
 <style>
   :root {
@@ -12,10 +14,10 @@
     --ink: #14202b;
     --muted: #55626e;
     --line: #dcdad3;
-    --brand: #12324a;
+    --brand: #06182B;
     --brand-ink: #ffffff;
-    --accent: #e2711d;
-    --accent-ink: #1a0f05;
+    --accent: #F26C06;
+    --accent-ink: #1a0b00;
     --radius: 10px;
     --maxw: 1180px;
     /* dataviz */
@@ -35,8 +37,8 @@
       --ink: #e8ecef;
       --muted: #9aa8b4;
       --line: #263644;
-      --brand: #0b2233;
-      --accent: #f08a3c;
+      --brand: #06182B;
+      --accent: #F5832B;
       --s1: #3987e5;
       --s2: #d95926;
       --s3: #199e70;
@@ -65,8 +67,8 @@
     background: color-mix(in srgb, var(--bg) 92%, transparent);
     backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
   .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 12px; }
-  .logo { font-weight: 800; letter-spacing: .04em; text-decoration: none; display: flex; align-items: center; gap: 10px; font-size: .95rem; }
-  .logo i { width: 14px; height: 14px; background: var(--accent); display: inline-block; transform: rotate(45deg); }
+  .logo { text-decoration: none; display: flex; align-items: center; }
+  .logo img { height: 34px; width: auto; display: block; }
   .top nav { display: flex; gap: 18px; align-items: center; }
   .top nav a.back { text-decoration: none; font-size: .95rem; color: var(--muted); }
   .top nav a.back:hover { color: var(--ink); }
@@ -239,7 +241,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="index.html"><i></i><span>MARCO ZERO</span></a>
+    <a class="logo" href="index.html" aria-label="ORBEX, voltar ao site"><picture><source srcset="img/orbex-horizontal-sem-subtitulo-branco.svg" media="(prefers-color-scheme: dark)"><img src="img/orbex-horizontal-sem-subtitulo.svg" alt="ORBEX" width="116" height="34"></picture></a>
     <nav aria-label="Principal">
       <a class="back" href="index.html">← <span>Voltar ao </span>site</a>
       <a class="btn" href="index.html#contato">Fale conosco</a>
@@ -402,7 +404,7 @@
 </section>
 
 <footer>
-  <div class="wrap">© 2026 Marco Zero Consultoria Industrial · Exemplo com dados fictícios</div>
+  <div class="wrap">© 2026 ORBEX Soluções em Engenharia · Exemplo com dados fictícios</div>
 </footer>
 
 <div id="tip" role="status" aria-live="polite"></div>

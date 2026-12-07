@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marco Zero | Consultoria Industrial</title>
-<meta name="description" content="Consultoria industrial em manutenção, confiabilidade de ativos e planejamento de paradas. Diagnóstico, plano e acompanhamento com indicadores.">
+<title>ORBEX | Soluções em Engenharia</title>
+<meta name="description" content="ORBEX Soluções em Engenharia: consultoria industrial em manutenção, confiabilidade de ativos e planejamento de paradas. Diagnóstico, plano e acompanhamento com indicadores.">
+<meta name="theme-color" content="#06182B">
+<meta property="og:title" content="ORBEX | Soluções em Engenharia">
+<meta property="og:description" content="Projetando soluções. Construindo resultados. Manutenção, confiabilidade de ativos e planejamento de paradas.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="img/orbex-icone-app.svg">
+<link rel="apple-touch-icon" href="img/orbex-icone-app.svg">
 <style>
   :root {
-    --bg: #f6f5f2;
+    --bg: #f4f6f9;
     --surface: #ffffff;
-    --ink: #14202b;
-    --muted: #55626e;
-    --line: #dcdad3;
-    --brand: #12324a;
+    --ink: #06182B;
+    --muted: #4f5d70;
+    --line: #d9dee6;
+    --brand: #06182B;
     --brand-ink: #ffffff;
-    --accent: #e2711d;
-    --accent-ink: #1a0f05;
+    --accent: #F26C06;
+    --accent-ink: #1a0b00;
     --todo-bg: #fff3b8;
     --todo-ink: #5a4500;
     --radius: 10px;
@@ -23,14 +29,14 @@
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0f1820;
-      --surface: #16222d;
-      --ink: #e8ecef;
-      --muted: #9aa8b4;
-      --line: #263644;
-      --brand: #0b2233;
+      --bg: #040f1c;
+      --surface: #0b1f36;
+      --ink: #e8ecf1;
+      --muted: #9aa8b8;
+      --line: #1c3350;
+      --brand: #06182B;
       --brand-ink: #ffffff;
-      --accent: #f08a3c;
+      --accent: #F5832B;
       --accent-ink: #1a0f05;
       --todo-bg: #4a3c0a;
       --todo-ink: #ffe9a0;
@@ -67,9 +73,9 @@
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--line);
   }
-  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 12px; }
-  .logo { font-weight: 800; letter-spacing: .04em; text-decoration: none; display: flex; align-items: center; gap: 10px; }
-  .logo i { width: 14px; height: 14px; background: var(--accent); display: inline-block; transform: rotate(45deg); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 12px; }
+  .logo { text-decoration: none; display: flex; align-items: center; }
+  .logo img { height: 46px; width: auto; display: block; }
   nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; align-items: center; }
   nav a { text-decoration: none; font-size: .95rem; color: var(--muted); }
   nav a:hover { color: var(--ink); }
@@ -81,15 +87,27 @@
   .btn:hover { filter: brightness(1.06); }
   .btn.ghost { background: transparent; color: inherit; border-color: currentColor; }
   nav .btn { padding: .5em 1em; color: var(--accent-ink); white-space: nowrap; }
-  .logo { font-size: .95rem; }
   nav a.btn:hover { color: var(--accent-ink); }
   .btn.sm { padding: .5em 1em; font-size: .92rem; }
   .card .card-cta { margin: auto 0 0; padding-top: 1rem; }
   .card .card-cta .btn { color: var(--accent-ink); }
 
   /* hero */
-  .hero { background: var(--brand); color: var(--brand-ink); padding: 72px 0 64px; }
-  .hero .grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
+  .hero { background: var(--brand); color: var(--brand-ink); padding: 72px 0 64px; position: relative; overflow: hidden; isolation: isolate; }
+  .hero .grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; position: relative; }
+  /* faixas diagonais da identidade visual */
+  .hero::before, .hero::after, .cta::before {
+    content: ""; position: absolute; z-index: -1; pointer-events: none;
+    width: 46px; height: 340px; transform: skewX(-38deg);
+  }
+  .hero::before { right: 70px; bottom: -40px; background: var(--accent); }
+  .hero::after  { right: 150px; bottom: -40px; background: rgba(255,255,255,.07); width: 90px; }
+  .hero .lion {
+    position: absolute; z-index: -1; right: -40px; top: 50%; transform: translateY(-50%);
+    width: 420px; height: auto; opacity: .06; pointer-events: none;
+  }
+  .slogan { font-size: .82rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #cfdbe5; display: flex; align-items: center; gap: 14px; }
+  .slogan::before { content: ""; width: 40px; height: 3px; background: var(--accent); flex: none; }
   .hero p.lead { font-size: 1.15rem; color: #cfdbe5; max-width: 34em; }
   .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 1.5rem; }
   .stat {
@@ -146,7 +164,11 @@
   .sectors { display: flex; flex-wrap: wrap; gap: 10px; }
   .sectors span { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .5em 1em; font-weight: 600; }
 
-  .cta { background: var(--brand); color: var(--brand-ink); text-align: center; }
+  .cta { background: var(--brand); color: var(--brand-ink); text-align: center; position: relative; overflow: hidden; isolation: isolate; }
+  .cta::before { left: 40px; top: -60px; height: 260px; background: var(--accent); width: 30px; }
+  .cta .brandmark { width: min(420px, 86%); height: auto; display: block; margin: 0 auto 2rem; }
+  .cta .slogan { justify-content: center; margin-top: 2rem; }
+  .cta .slogan::after { content: ""; width: 40px; height: 3px; background: var(--accent); flex: none; }
   .cta p { color: #cfdbe5; max-width: 34em; margin-inline: auto; }
   .cta .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
   .cta .btn.ghost { color: #fff; }
@@ -159,6 +181,9 @@
     .cards { grid-template-columns: 1fr; }
     .steps { grid-template-columns: repeat(2, 1fr); }
     nav li.hide-s { display: none; }
+    .logo img { height: 32px; }
+    .hero .lion { width: 300px; right: -80px; }
+    .hero::before, .hero::after { right: -10px; }
     section { padding: 48px 0; }
     .hero { padding: 48px 0 44px; }
   }
@@ -171,7 +196,12 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#topo"><i></i><span>MARCO ZERO</span></a>
+    <a class="logo" href="#topo" aria-label="ORBEX Soluções em Engenharia, início">
+      <picture>
+        <source srcset="img/orbex-horizontal-sem-subtitulo-branco.svg" media="(prefers-color-scheme: dark)">
+        <img src="img/orbex-horizontal-sem-subtitulo.svg" alt="ORBEX" width="156" height="46">
+      </picture>
+    </a>
     <nav aria-label="Principal">
       <ul>
         <li class="hide-s"><a href="#servicos">Serviços</a></li>
@@ -188,9 +218,10 @@
 
   <!-- HERO -->
   <div class="hero">
+    <img class="lion" src="img/orbex-leao-branco.svg" alt="" aria-hidden="true">
     <div class="wrap grid">
       <div>
-        <span class="eyebrow">Consultoria industrial</span>
+        <span class="eyebrow">Soluções em Engenharia · Consultoria industrial</span>
         <h1>Menos parada não planejada. Mais previsibilidade na operação.</h1>
         <p class="lead">Ajudamos indústrias e prestadoras de serviço a organizar a manutenção, aumentar a confiabilidade dos ativos, resolver falhas em equipamentos rotativos e planejar paradas com prazo, custo e escopo sob controle.</p>
         <div class="actions">
@@ -391,20 +422,22 @@
   <!-- CONTATO -->
   <section id="contato" class="cta">
     <div class="wrap">
+      <img class="brandmark" src="img/orbex-horizontal-branco.svg" alt="ORBEX Soluções em Engenharia" width="420" height="124">
       <h2>Vamos conversar sobre a sua operação?</h2>
       <p>Conte qual é o problema que mais custa caro hoje: falha repetida, parada que estoura prazo ou rotina desorganizada. Retornamos com uma proposta de diagnóstico.</p>
       <div class="actions">
         <a class="btn" href="https://wa.me/5513974058497" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn ghost" href="mailto:renanoliveira1967@gmail.com?subject=Contato%20pelo%20site">E-mail</a>
+        <a class="btn ghost" href="mailto:orbex.engenharia@gmail.com?subject=Contato%20pelo%20site">E-mail</a>
         <a class="btn ghost" href="https://www.linkedin.com/company/SUA-PAGINA" target="_blank" rel="noopener">LinkedIn</a>
       </div>
+      <p class="slogan">Projetando soluções. Construindo resultados.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Marco Zero Consultoria Industrial · <span class="todo">CNPJ</span></span>
+    <span>© 2026 ORBEX Soluções em Engenharia · <span class="todo">CNPJ</span></span>
     <span>Sorocaba, SP · Baixada Santista</span>
   </div>
 </footer>
