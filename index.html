@@ -106,6 +106,13 @@
     position: absolute; z-index: -1; right: -40px; top: 50%; transform: translateY(-50%);
     width: 420px; height: auto; opacity: .06; pointer-events: none;
   }
+  .hero-brand { width: clamp(220px, 30vw, 340px); margin-bottom: 2rem; }
+  .hero-brand img { width: 100%; height: auto; display: block; }
+  .hero-sub {
+    display: flex; justify-content: space-between; margin-top: .9rem;
+    font-weight: 700; font-size: clamp(.9rem, 1.5vw, 1.15rem); color: #fff; line-height: 1;
+  }
+  .hero-sub i { font-style: normal; }
   .slogan { font-size: .82rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #cfdbe5; display: flex; align-items: center; gap: 14px; }
   .slogan::before { content: ""; width: 40px; height: 3px; background: var(--accent); flex: none; }
   .hero p.lead { font-size: 1.15rem; color: #cfdbe5; max-width: 34em; }
@@ -221,7 +228,11 @@
     <img class="lion" src="img/orbex-leao-branco.svg" alt="" aria-hidden="true">
     <div class="wrap grid">
       <div>
-        <span class="eyebrow">Soluções em Engenharia · Consultoria industrial</span>
+        <div class="hero-brand">
+          <img src="img/orbex-nome-branco.svg" alt="ORBEX" width="340" height="55">
+          <span class="hero-sub" aria-label="Engenharia"><i>E</i><i>N</i><i>G</i><i>E</i><i>N</i><i>H</i><i>A</i><i>R</i><i>I</i><i>A</i></span>
+        </div>
+        <span class="eyebrow">Consultoria industrial</span>
         <h1>Menos parada não planejada. Mais previsibilidade na operação.</h1>
         <p class="lead">Ajudamos indústrias e prestadoras de serviço a organizar a manutenção, aumentar a confiabilidade dos ativos, resolver falhas em equipamentos rotativos e planejar paradas com prazo, custo e escopo sob controle.</p>
         <div class="actions">
